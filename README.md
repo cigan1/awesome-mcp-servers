@@ -361,6 +361,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 <br />
 - <img src="https://statsnet.co/favicon.ico" height="14"/> [Statsnet](https://github.com/usenetstate/statsnet-mcp) - Background check any company in the world: registration, executives, courts and finances. REMOTE: `https://statsnet.co/mcp` · Registry: `io.github.usenetstate/statsnet`
+- <img src="https://api.iconify.design/mdi/heart-pulse.svg?color=%2310B981" height="14"/> [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Clinical calculators (60/60 stateless tools), 52 evidence-based health quizzes, 134,700+ Vietnam medical & BHYT facilities, and 15-language health directory (educational reference only, Zero-PHI). REMOTE: `https://healthvietnam.com/mcp`
 
 ## 🤝 <a name="ai-services"></a>AI Services
 
